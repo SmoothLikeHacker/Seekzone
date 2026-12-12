@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#050505">
+<title>SeekZone — GPS Zone Hide and Seek</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="SeekZone">
+<link rel="stylesheet" href="libs/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="map"></div>
+<div id="app"></div>
+
+<!-- libs (bundled locally — no CDN dependency) -->
+<script src="libs/leaflet.js"></script>
+<script src="libs/mqtt.min.js"></script>
+<!-- engine (Kotlin/JS, UMD) -->
+<script src="kotlin_org_jetbrains_kotlin_kotlin_dom_api_compat.js"></script>
+<script src="kotlin-kotlin-stdlib.js"></script>
+<script src="SeekZone-webengine.js"></script>
+<!-- app -->
+<script src="app.js"></script>
+</body>
+</html>
